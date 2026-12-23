@@ -2,11 +2,13 @@
   Publication card used on the Publications page.
   d: a citation from _data/citations.yaml
   year: optional, shows a year bubble (timeline only)
+  anchor: optional, true gives the entry an id so the theme cards can link to it
+    (use once per paper per page)
 {% endcomment %}
 
 {% assign d = include.d %}
 {% assign cat = d.category | default: "bio" %}
-<div class="entry {{ cat }}">
+<div class="entry {{ cat }}"{% if include.anchor %} id="paper-{{ d.id | slugify }}"{% endif %}>
   {% if include.year %}<div class="year-bubble">{{ include.year }}</div>{% endif %}
   <div class="t-card">
     <h3 style="text-align:center;"><a href="{{ d.link }}" target="_blank" rel="noopener">{{ d.title }}</a></h3>

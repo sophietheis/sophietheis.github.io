@@ -32,6 +32,8 @@ nav:
   .theme-card ul li { font-size: .82rem; color: var(--dark-gray); padding: .2rem 0;
     border-bottom: 1px solid #f0f0f0; }
   .theme-card ul li:last-child { border-bottom: none; }
+  .theme-card ul li a { color: inherit; text-decoration: none; }
+  .theme-card ul li a:hover { text-decoration: underline; }
   .theme-card.bio   { border-color: var(--pub-bio); }
   .theme-card.tools { border-color: var(--pub-tools); }
   .theme-card.phys  { border-color: var(--pub-phys); }
@@ -77,7 +79,7 @@ nav:
     {%- assign papers = site.data.sources | where: "category", "bio" | sort: "date" | reverse %}
     <ul>
       {%- for d in papers %}
-      <li>{{ d.short_title | default: d.title | xml_escape }} ({{ d.date | date: "%Y" }}{% if d.preprint %}, preprint{% endif %})</li>
+      <li><a href="#paper-{{ d.id | slugify }}">{{ d.short_title | default: d.title | xml_escape }}</a> ({{ d.date | date: "%Y" }}{% if d.preprint %}, preprint{% endif %})</li>
       {%- endfor %}
     </ul>
   </div>
@@ -87,7 +89,7 @@ nav:
     {%- assign papers = site.data.sources | where: "category", "tools" | sort: "date" | reverse %}
     <ul>
       {%- for d in papers %}
-      <li>{{ d.short_title | default: d.title | xml_escape }} ({{ d.date | date: "%Y" }}{% if d.preprint %}, preprint{% endif %})</li>
+      <li><a href="#paper-{{ d.id | slugify }}">{{ d.short_title | default: d.title | xml_escape }}</a> ({{ d.date | date: "%Y" }}{% if d.preprint %}, preprint{% endif %})</li>
       {%- endfor %}
     </ul>
   </div>
@@ -97,7 +99,7 @@ nav:
     {%- assign papers = site.data.sources | where: "category", "phys" | sort: "date" | reverse %}
     <ul>
       {%- for d in papers %}
-      <li>{{ d.short_title | default: d.title | xml_escape }} ({{ d.date | date: "%Y" }}{% if d.preprint %}, preprint{% endif %})</li>
+      <li><a href="#paper-{{ d.id | slugify }}">{{ d.short_title | default: d.title | xml_escape }}</a> ({{ d.date | date: "%Y" }}{% if d.preprint %}, preprint{% endif %})</li>
       {%- endfor %}
     </ul>
   </div>
@@ -114,7 +116,7 @@ nav:
 
 ## Preprint
 {% assign preprints = site.data.citations | where_exp: "d", "d.preprint == true" | sort: "date" | reverse %}
-{% for d in preprints %}{% include pub-card.html d=d %}{% endfor %}
+{% for d in preprints %}{% include pub-card.html d=d anchor=true %}{% endfor %}
 
 {% include section.html %}
 
@@ -127,10 +129,10 @@ nav:
 {% for d in pubs %}
   {% assign year = d.date | date: "%Y" %}
   {% if year != prev_year %}
-    {% include pub-card.html d=d year=year %}
+    {% include pub-card.html d=d year=year anchor=true %}
     {% assign prev_year = year %}
   {% else %}
-    {% include pub-card.html d=d %}
+    {% include pub-card.html d=d anchor=true %}
   {% endif %}
 {% endfor %}
 </div>
