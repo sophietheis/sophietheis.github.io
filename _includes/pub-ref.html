@@ -1,0 +1,18 @@
+{%- comment -%}
+  Short linked reference, filled from _data/sources.yaml
+  Usage: {% raw %}{% include pub-ref.html id="doi:10.xxxx/xxxx" %}{% endraw %}
+{%- endcomment -%}
+{%- assign ref = site.data.sources | where: "id", include.id | first -%}
+{%- assign me = "<strong>Theis</strong>" -%}
+{%- assign first = ref.authors[0] | split: " " | last | replace: "Theis", me -%}
+<div class="pub-ref">
+  <a href="{{ ref.link }}" target="_blank" rel="noopener">
+    {%- if ref.authors.size > 3 -%}
+      {{ first }}{% unless first == me %}, {{ me }}{% endunless %} et al.
+    {%- else -%}
+      {%- for author in ref.authors -%}
+        {%- if forloop.first -%}{%- elsif forloop.last %} &amp; {% else %}, {% endif -%}
+        {{ author | split: " " | last | replace: "Theis", me }}
+      {%- endfor -%}.
+    {%- endif %} <em>{{ ref.publisher }}</em>, {{ ref.date | date: "%Y" }}.</a>
+</div>

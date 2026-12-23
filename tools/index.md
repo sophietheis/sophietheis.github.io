@@ -65,7 +65,7 @@ nav:
 
 <body>
 <p class="tools-subtitle">
-  Understanding how tissues bend, fold and rearrange during development requires bridging two worlds that rarely talk to each other: the 
+  Understanding how tissues bend, fold and rearrange during development requires bridging two worlds: the 
   <strong>microscope</strong> and the <strong>mathematical model</strong>. These three open-source tools form a continuous pipeline that does exactly that — 
   starting from raw 3D fluorescence images of living tissues, extracting quantitative geometric and mechanical information from every cell, 
   and feeding those measurements into physics-based simulations to test and generate hypotheses about morphogenetic mechanisms.
@@ -99,9 +99,7 @@ nav:
       <span class="tag">cell mechanics</span>
       <span class="tag">deformed epithelia</span>
     </div>
-    <div class="pub-ref">
-      Merle, Theis et al. <em>Developmental Cell</em> 58(20), 2023.
-    </div>
+    {% include pub-ref.html id="doi:10.1016/j.devcel.2023.07.017" %}
   </div>
 
   <!-- CELLMET -->
@@ -130,9 +128,7 @@ nav:
       <span class="tag">3D analysis</span>
       <span class="tag">confluent cells</span>
     </div>
-    <div class="pub-ref">
-      <strong>Theis</strong> et al. <em>PLOS Computational Biology</em> 21(7), 2025.
-    </div>
+    {% include pub-ref.html id="doi:10.1371/journal.pcbi.1013260" %}
   </div>
 
   <!-- TYSSUE -->
@@ -161,9 +157,7 @@ nav:
       <span class="tag">Python library</span>
       <span class="tag">morphogenesis</span>
     </div>
-    <div class="pub-ref">
-      <strong>Theis</strong>, Suzanne & Gay. <em>Journal of Open Source Software</em> 6(62), 2021.
-    </div>
+    {% include pub-ref.html id="doi:10.21105/joss.02973" %}
   </div>
 
 </div>
