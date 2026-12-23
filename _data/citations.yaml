@@ -12,6 +12,7 @@
   date: '2026-12-14'
   link: https://www.biorxiv.org/content/10.64898/2026.12.11.773240v1
   preprint: true
+  category: tools
   orcid: 0000-0003-4206-8153
   plugin: sources.py
   file: sources.yaml
@@ -30,7 +31,9 @@
   publisher: biorxiv
   date: '2026-12-16'
   link: https://www.biorxiv.org/content/10.64898/2026.12.11.773209v2
+  short_title: Ribosome availability & translation
   preprint: true
+  category: bio
   orcid: 0000-0003-4206-8153
   plugin: sources.py
   file: sources.yaml
@@ -49,6 +52,7 @@
   publisher: Current Biology
   date: '2026-12-07'
   link: https://www.cell.com/current-biology/fulltext/S0960-9822(26)01353-9
+  short_title: Cell shape & muscle development
   category: bio
   orcid: 0000-0003-4206-8153
   plugin: sources.py
@@ -65,6 +69,7 @@
   publisher: Physical Review E
   date: '2026-05-12'
   link: https://journals.aps.org/pre/accepted/10.1103/94b4-zsgb
+  short-title: Stress anisotropy in 3D curved tissue
   category: phys
   orcid: 0000-0003-4206-8153
   plugin: sources.py
@@ -85,6 +90,7 @@
   publisher: Development
   date: '2026-06-15'
   link: https://journals.biologists.com/dev/article/doi/10.1242/dev.205849/371976/Boundary-constraints-can-determine-pattern?guestAccessKey=
+  short_title: Boundary constraints & patterning
   category: bio
   orcid: 0000-0003-4206-8153
   plugin: sources.py
@@ -104,6 +110,7 @@
   publisher: Molecular Biology of the Cell
   date: '2026-04-01'
   link: https://doi.org/10.1091/mbc.E25-12-0600
+  short-title: Fluorophore optimisation in Drosophila
   category: phys
   orcid: 0000-0003-4206-8153
   plugin: sources.py
@@ -122,6 +129,7 @@
   publisher: PLOS Computational Biology
   date: '2025-07-30'
   link: https://doi.org/g96vdw
+  short_title: "CellMet \u2014 3D shape metrics"
   category: tools
   orcid: 0000-0003-4206-8153
   plugin: sources.py
@@ -143,6 +151,7 @@
   publisher: Developmental Cell
   date: '2023-10-01'
   link: https://doi.org/g96vd3
+  short-title: "DISSECT \u2014 3D segmentation"
   category: tools
   orcid: 0000-0003-4206-8153
   plugin: sources.py
@@ -160,6 +169,7 @@
   publisher: Physical Review Letters
   date: '2023-03-06'
   link: https://doi.org/g96vd4
+  short-title: Curvature-driven cell rearrangements
   category: phys
   orcid: 0000-0003-4206-8153
   plugin: sources.py
@@ -179,6 +189,7 @@
   publisher: Developmental Cell
   date: '2022-03-01'
   link: https://doi.org/g96vd5
+  short_title: Apoptosis in neural tube bending
   category: bio
   orcid: 0000-0003-4206-8153
   plugin: sources.py
@@ -194,6 +205,7 @@
   publisher: Journal of Open Source Software
   date: '2021-06-07'
   link: https://doi.org/g96vd6
+  short-title: "Tyssue \u2014 epithelium simulation"
   category: tools
   orcid: 0000-0003-4206-8153
   plugin: sources.py
@@ -213,6 +225,7 @@
   publisher: Developmental Cell
   date: '2021-03-01'
   link: https://doi.org/g96vd7
+  short_title: Arp2/3 morphogenetic robustness
   category: bio
   orcid: 0000-0003-4206-8153
   plugin: sources.py
@@ -232,6 +245,7 @@
   publisher: Nature Communications
   date: '2019-07-04'
   link: https://doi.org/gj7cgh
+  short_title: EMT mechanics in Drosophila
   category: bio
   orcid: 0000-0003-4206-8153
   plugin: sources.py
