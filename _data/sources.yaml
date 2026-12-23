@@ -2,6 +2,7 @@
 
 - id: https://doi.org/10.64898/2026.12.11.773240
   title: "HOT-POT: guiding the acquisition and analysis of live imaging data to infer translation kinetics"
+  short_title: HOT-POT - Translation kinetics 
   authors:
   - Sophie Theis
   - Pierre Bensidoun
@@ -19,7 +20,7 @@
 
 - id: https://doi.org/10.64898/2026.12.11.773209
   title: Ribosome availability shapes translation in space and time during embryogenesis
-  short_title: Ribosome availability & translation
+  short_title: Translation dynamics in Drosophila
   authors:
   - Pierre Bensidoun
   - Sophie Theis
@@ -68,7 +69,7 @@
 
 - id: doi:10.1103/94b4-zsgb
   title: Stress anisotropy in 3D active curved structures
-  short-title: Stress anisotropy in 3D curved tissue
+  short_title: Stress anisotropy in 3D curved tissue
   authors:
   - Yuting Lou
   - Sophie Theis
@@ -111,7 +112,7 @@
 
 - id: https://doi.org/10.1091/mbc.E25-12-0600
   title: Identification of optimal fluorophores for use in the Drosophila embryo
-  short-title: Fluorophore optimisation in Drosophila
+  short_title: Fluorophore optimisation in Drosophila
   authors:
   - Bernardo Chapa-y-Lazo
   - Thamarailingam Athilingam
@@ -153,7 +154,7 @@
 - id: doi:10.1016/j.devcel.2023.07.017
   title: DISSECT is a tool to segment and explore cell and tissue mechanics in highly
     deformed 3D epithelia
-  short-title: DISSECT — 3D segmentation
+  short_title: DISSECT — 3D segmentation
   authors:
   - Tatiana Merle
   - Sophie Theis
@@ -175,7 +176,7 @@
 
 - id: doi:10.1103/PhysRevLett.130.108401
   title: Curvature-Induced Cell Rearrangements in Biological Tissues
-  short-title: Curvature-driven cell rearrangements
+  short_title: Curvature-driven cell rearrangements
   authors:
   - Yuting Lou
   - Jean-Francois Rupprecht
@@ -215,7 +216,7 @@
 
 - id: doi:10.21105/joss.02973
   title: 'Tyssue: an epithelium simulation library'
-  short-title: Tyssue — epithelium simulation
+  short_title: Tyssue — epithelium simulation
   authors:
   - Sophie Theis
   - Magali Suzanne
