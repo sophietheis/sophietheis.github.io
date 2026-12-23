@@ -1,8 +1,48 @@
 ####################################### Preprint #######################################
 
+- id: https://doi.org/10.64898/2026.12.11.773240
+  title: HOT-POT: guiding the acquisition and analysis of live imaging data to infer translation kinetics
+  authors:
+  - Sophie Theis
+  - Pierre Bensidoun
+  - Mounia Lagha
+  - Timothy E. Saunders
+  preprint: True
+  publisher: biorxiv
+  date: '2026-12-14'
+  link: https://www.biorxiv.org/content/10.64898/2026.12.11.773240v1
+  orcid: 0000-0003-4206-8153
+  plugin: orcid.py
+  file: orcid.yaml
 
-- id: https://doi.org/10.1101/2025.09.22.677369
-  title: A structural transition ensures robust formation of skeletal muscle
+
+- id: https://doi.org/10.64898/2026.12.11.773209
+  title: Ribosome availability shapes translation in space and time during embryogenesis
+  authors:
+  - Pierre Bensidoun
+  - Sophie Theis
+  - Charlene Clot
+  - Laurence Berry
+  - Antonio Trullo
+  - Morgane Verbrugghe
+  - Aloïs Wallee
+  - Timothy E. Saunders
+  - Mounia Lagha
+  preprint: True
+  publisher: biorxiv
+  date: '2026-12-16'
+  link: https://www.biorxiv.org/content/10.64898/2026.12.11.773209v2
+  orcid: 0000-0003-4206-8153
+  plugin: orcid.py
+  file: orcid.yaml
+
+
+
+
+####################################### published #######################################
+
+- id: https://doi.org/10.1016/j.cub.2026.10.019
+  title: A putative structural transition underlies reliable formation of skeletal muscle
   authors:
   - Mario A. Mendieta-Serrano
   - Yiqi Hou
@@ -12,16 +52,15 @@
   - Berta Verd
   - Robert G. Parton
   - Timothy E. Saunders
-  preprint: true
-  publisher: BioRxiv
-  date: '2025-09-22'
-  link: https://doi.org/10.1101/2025.09.22.677369
+  publisher: Current Biology
+  category: bio
+  date: '2026-12-07'
+  link: https://www.cell.com/current-biology/fulltext/S0960-9822(26)01353-9
   orcid: 0000-0003-4206-8153
   plugin: orcid.py
   file: orcid.yaml
+  image: images/paper_2026_muscle.jpg
 
-
-####################################### published #######################################
 
 - id: doi:10.1103/94b4-zsgb
   title: Stress anisotropy in 3D active curved structures
