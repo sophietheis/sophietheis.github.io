@@ -1,7 +1,7 @@
 ####################################### Preprint #######################################
 
 - id: https://doi.org/10.64898/2026.12.11.773240
-  title: HOT-POT: guiding the acquisition and analysis of live imaging data to infer translation kinetics
+  title: "HOT-POT: guiding the acquisition and analysis of live imaging data to infer translation kinetics"
   authors:
   - Sophie Theis
   - Pierre Bensidoun
@@ -25,7 +25,7 @@
   - Laurence Berry
   - Antonio Trullo
   - Morgane Verbrugghe
-  - Aloïs Wallee
+  - "Alo\xEFs Wallee"
   - Timothy E. Saunders
   - Mounia Lagha
   preprint: True

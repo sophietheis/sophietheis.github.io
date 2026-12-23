@@ -75,6 +75,7 @@ nav:
   <div class="theme-card bio">
     <h4 style="text-align:center;">🔬 Developmental biology</h4>
     <ul>
+      <li>Cell shape &amp; muscle development (2026)</li>
       <li>Boundary constraints &amp; patterning (2026)</li>
       <li>Apoptosis in neural tube bending (2022)</li>
       <li>Arp2/3 morphogenetic robustness (2021)</li>
