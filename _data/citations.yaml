@@ -11,6 +11,7 @@
   publisher: biorxiv
   date: '2026-12-14'
   link: https://www.biorxiv.org/content/10.64898/2026.12.11.773240v1
+  short_title: HOT-POT - Translation kinetics
   preprint: true
   category: tools
   orcid: 0000-0003-4206-8153
@@ -31,7 +32,7 @@
   publisher: biorxiv
   date: '2026-12-16'
   link: https://www.biorxiv.org/content/10.64898/2026.12.11.773209v2
-  short_title: Ribosome availability & translation
+  short_title: Translation dynamics in Drosophila
   preprint: true
   category: bio
   orcid: 0000-0003-4206-8153
@@ -69,7 +70,7 @@
   publisher: Physical Review E
   date: '2026-05-12'
   link: https://journals.aps.org/pre/accepted/10.1103/94b4-zsgb
-  short-title: Stress anisotropy in 3D curved tissue
+  short_title: Stress anisotropy in 3D curved tissue
   category: phys
   orcid: 0000-0003-4206-8153
   plugin: sources.py
@@ -110,7 +111,7 @@
   publisher: Molecular Biology of the Cell
   date: '2026-04-01'
   link: https://doi.org/10.1091/mbc.E25-12-0600
-  short-title: Fluorophore optimisation in Drosophila
+  short_title: Fluorophore optimisation in Drosophila
   category: phys
   orcid: 0000-0003-4206-8153
   plugin: sources.py
@@ -151,7 +152,7 @@
   publisher: Developmental Cell
   date: '2023-10-01'
   link: https://doi.org/g96vd3
-  short-title: "DISSECT \u2014 3D segmentation"
+  short_title: "DISSECT \u2014 3D segmentation"
   category: tools
   orcid: 0000-0003-4206-8153
   plugin: sources.py
@@ -169,7 +170,7 @@
   publisher: Physical Review Letters
   date: '2023-03-06'
   link: https://doi.org/g96vd4
-  short-title: Curvature-driven cell rearrangements
+  short_title: Curvature-driven cell rearrangements
   category: phys
   orcid: 0000-0003-4206-8153
   plugin: sources.py
@@ -205,7 +206,7 @@
   publisher: Journal of Open Source Software
   date: '2021-06-07'
   link: https://doi.org/g96vd6
-  short-title: "Tyssue \u2014 epithelium simulation"
+  short_title: "Tyssue \u2014 epithelium simulation"
   category: tools
   orcid: 0000-0003-4206-8153
   plugin: sources.py
