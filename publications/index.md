@@ -74,30 +74,31 @@ nav:
 
   <div class="theme-card bio">
     <h4 style="text-align:center;">🔬 Developmental biology</h4>
+    {%- assign papers = site.data.sources | where: "category", "bio" | sort: "date" | reverse %}
     <ul>
-      <li>Cell shape &amp; muscle development (2026)</li>
-      <li>Boundary constraints &amp; patterning (2026)</li>
-      <li>Apoptosis in neural tube bending (2022)</li>
-      <li>Arp2/3 morphogenetic robustness (2021)</li>
-      <li>EMT mechanics in Drosophila (2019)</li>
+      {%- for d in papers %}
+      <li>{{ d.short_title | default: d.title | xml_escape }} ({{ d.date | date: "%Y" }}{% if d.preprint %}, preprint{% endif %})</li>
+      {%- endfor %}
     </ul>
   </div>
 
   <div class="theme-card tools">
     <h4 style="text-align:center;">🛠 Computational tools</h4>
+    {%- assign papers = site.data.sources | where: "category", "tools" | sort: "date" | reverse %}
     <ul>
-      <li>CellMet — 3D shape metrics (2025)</li>
-      <li>DISSECT — 3D segmentation (2023)</li>
-      <li>Tyssue — epithelium simulation (2021)</li>
+      {%- for d in papers %}
+      <li>{{ d.short_title | default: d.title | xml_escape }} ({{ d.date | date: "%Y" }}{% if d.preprint %}, preprint{% endif %})</li>
+      {%- endfor %}
     </ul>
   </div>
 
   <div class="theme-card phys">
     <h4 style="text-align:center;">📐 Theory and imaging</h4>
+    {%- assign papers = site.data.sources | where: "category", "phys" | sort: "date" | reverse %}
     <ul>
-      <li>Fluorophore optimisation in Drosophila (2026)</li>
-      <li>Stress anisotropy in 3D curved tissue (2026)</li>
-      <li>Curvature-driven cell rearrangements (2023)</li>
+      {%- for d in papers %}
+      <li>{{ d.short_title | default: d.title | xml_escape }} ({{ d.date | date: "%Y" }}{% if d.preprint %}, preprint{% endif %})</li>
+      {%- endfor %}
     </ul>
   </div>
 

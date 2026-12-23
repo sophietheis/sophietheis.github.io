@@ -8,6 +8,7 @@
   - Mounia Lagha
   - Timothy E. Saunders
   preprint: True
+  category: tools
   publisher: biorxiv
   date: '2026-12-14'
   link: https://www.biorxiv.org/content/10.64898/2026.12.11.773240v1
@@ -18,6 +19,7 @@
 
 - id: https://doi.org/10.64898/2026.12.11.773209
   title: Ribosome availability shapes translation in space and time during embryogenesis
+  short_title: Ribosome availability & translation
   authors:
   - Pierre Bensidoun
   - Sophie Theis
@@ -29,6 +31,7 @@
   - Timothy E. Saunders
   - Mounia Lagha
   preprint: True
+  category: bio
   publisher: biorxiv
   date: '2026-12-16'
   link: https://www.biorxiv.org/content/10.64898/2026.12.11.773209v2
@@ -43,6 +46,7 @@
 
 - id: https://doi.org/10.1016/j.cub.2026.10.019
   title: A putative structural transition underlies reliable formation of skeletal muscle
+  short_title: Cell shape & muscle development
   authors:
   - Mario A. Mendieta-Serrano
   - Yiqi Hou
@@ -64,6 +68,7 @@
 
 - id: doi:10.1103/94b4-zsgb
   title: Stress anisotropy in 3D active curved structures
+  short-title: Stress anisotropy in 3D curved tissue
   authors:
   - Yuting Lou
   - Sophie Theis
@@ -83,6 +88,7 @@
 
 - id: doi:10.1242/dev.205849
   title: Boundary constraints can determine pattern emergence
+  short_title: Boundary constraints & patterning
   authors:
   - Yi Ting Loo
   - Juliet Chen
@@ -105,6 +111,7 @@
 
 - id: https://doi.org/10.1091/mbc.E25-12-0600
   title: Identification of optimal fluorophores for use in the Drosophila embryo
+  short-title: Fluorophore optimisation in Drosophila
   authors:
   - Bernardo Chapa-y-Lazo
   - Thamarailingam Athilingam
@@ -126,6 +133,7 @@
 - id: doi:10.1371/journal.pcbi.1013260
   title: 'CellMet: Extracting 3D shape and topology metrics from confluent cells within
     tissues'
+  short_title: CellMet — 3D shape metrics
   authors:
   - Sophie Theis
   - Mario A. Mendieta-Serrano
@@ -145,6 +153,7 @@
 - id: doi:10.1016/j.devcel.2023.07.017
   title: DISSECT is a tool to segment and explore cell and tissue mechanics in highly
     deformed 3D epithelia
+  short-title: DISSECT — 3D segmentation
   authors:
   - Tatiana Merle
   - Sophie Theis
@@ -166,6 +175,7 @@
 
 - id: doi:10.1103/PhysRevLett.130.108401
   title: Curvature-Induced Cell Rearrangements in Biological Tissues
+  short-title: Curvature-driven cell rearrangements
   authors:
   - Yuting Lou
   - Jean-Francois Rupprecht
@@ -184,6 +194,7 @@
 
 - id: doi:10.1016/j.devcel.2022.02.020
   title: Force-generating apoptotic cells orchestrate avian neural tube bending
+  short_title: Apoptosis in neural tube bending
   authors:
   - Daniela Roellig
   - Sophie Theis
@@ -204,6 +215,7 @@
 
 - id: doi:10.21105/joss.02973
   title: 'Tyssue: an epithelium simulation library'
+  short-title: Tyssue — epithelium simulation
   authors:
   - Sophie Theis
   - Magali Suzanne
@@ -221,6 +233,7 @@
 - id: doi:10.1016/j.devcel.2021.01.005
   title: Arp2/3-dependent mechanical control of morphogenetic robustness in an inherently
     challenging environment
+  short_title: Arp2/3 morphogenetic robustness
   authors:
   - Emmanuel Martin
   - Sophie Theis
@@ -241,6 +254,7 @@
 - id: doi:10.1038/s41467-019-10720-0
   title: "Mechanical impact of epithelial\u2212mesenchymal transition on epithelial\
     \ morphogenesis in Drosophila"
+  short_title: EMT mechanics in Drosophila
   authors:
   - "M\xE9lanie Gracia"
   - Sophie Theis
